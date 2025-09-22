@@ -17,11 +17,44 @@
 */
 
 var company = {
-  name: "Azul Bebê Jujuba Linha Aéreas",
-  location: "Brazil",
-  employees: "Pedro, João, Guilherme, Gabriel, Francisca, Fernada, Jordana",
+	name: "Azul Bebê Jujuba Linha Aéreas",
+	location: "Brazil",
+	employees:
+		"Pedro, João, Guilherme, Gabriel, Francisca, Fernada, Jordana, Matheus, Lucas, Jorge, Eduardo, Francisco, Rocha, Rafael, Danilo, Maria, Samanta",
 };
 
-const nEmployees = company.forEach((element) => {
-  company.employees++;
-});
+var listaFuncionarios = company.employees
+	.split(",")
+	.map((n) => n.trim())
+	.filter((n) => n != "");
+
+var quantidadeFuncionarios = listaFuncionarios.length;
+
+console.log(
+	`Lista de funcionários: ${listaFuncionarios}\nQuantidade de funcioários: ${quantidadeFuncionarios}`
+);
+
+company.ceo = {
+	name: "Senador Neil Armstrong",
+	age: 58,
+};
+
+var nomeReverso = Array.from(company.ceo.name).reverse().join("");
+
+console.log(nomeReverso);
+
+company.location;
+
+function updateLocation(company, newPlace) {
+	localizacaoAntiga = company.location.oldPlace;
+	localizacaoAtual = company.location.actualPlace;
+	historico = company.location.history;
+
+	historico.push(newPlace);
+}
+
+updateLocation(company, "Buenos Aires");
+
+console.log(company.location);
+
+delete company.ceo;

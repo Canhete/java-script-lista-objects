@@ -17,9 +17,9 @@
 */
 
 var book = {
-  title: "Alice no País das Maravilhas",
-  author: "Lewis Carroll",
-  pages: 136,
+	title: "Alice no País das Maravilhas",
+	author: "Lewis Carroll",
+	pages: 136,
 };
 
 console.log(book.title.toLowerCase());
@@ -31,10 +31,10 @@ console.log(book.property.includes("magic"));
 console.log(book.property.indexOf("Romance"));
 
 book = [
-  { title: "Alice no País das Maravilhas", pages: 136 },
-  { title: "Harry Potter", pages: 240 },
-  { title: "Orgulho e Preconceito", pages: 130 },
-  { title: "A Espera de um Milagre", pages: 180 },
+	{ title: "Alice no País das Maravilhas", pages: 136 },
+	{ title: "Harry Potter", pages: 240 },
+	{ title: "Orgulho e Preconceito", pages: 130 },
+	{ title: "A Espera de um Milagre", pages: 180 },
 ];
 
 const startsWithA = book.filter((a) => a.title.startsWith("A"));
@@ -46,23 +46,24 @@ console.log(biggerThan200Pages);
 const { title, pages } = book;
 console.log(`O livro ${title} tem ${pages} páginas`);
 
-book.pages *= 2;
+var paginas = book.pages;
+paginas *= 2;
 
-console.log(book.pages);
+console.log(paginas);
 
-book.actors = ["Alice", "Lebre", "Gato Risonho", "Lagarta"];
+book.actors = ["Alice", "Lebre", "Gato Risonho", "Lagarta", "Rainha de Copas"];
 
 console.log(book.actors.join(", "));
 
 const movie = {
-  title: "Shrek",
-  producer: "Dreamworks",
-  year: 2006,
-  genre: "Comedy",
+	title: "Shrek",
+	producer: "Dreamworks",
+	year: 2006,
+	genre: "Comedy",
 };
 
 console.log(Object.keys(movie));
 
 Object.values(movie).forEach((value) => {
-  console.log(value + ":", typeof value);
+	console.log(value + ":", typeof value);
 });
